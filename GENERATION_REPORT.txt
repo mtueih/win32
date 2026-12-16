@@ -1,0 +1,147 @@
+# win32zig generation report
+# winmd: Windows.Win32.winmd 71.0.45-preview
+# zig: 0.17.1
+
+namespaces = 341
+enums = 7658
+records = 17665
+coms = 7877
+delegates = 2983
+handles = 251
+aliases = 178
+functions = 18364
+constants = 88835
+arch_variant_types = 261
+skipped_top_level_types = 372
+collisions = 17
+warnings = 0
+attr_decode_failures = 0
+
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::D3D12_CPU_DESCRIPTOR_HANDLE from Windows.Win32.AI.MachineLearning.DirectML
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::D3D12_GPU_DESCRIPTOR_HANDLE from Windows.Win32.AI.MachineLearning.DirectML
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.AI.MachineLearning.DirectML
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12CommandList from Windows.Win32.AI.MachineLearning.DirectML
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12CommandList from Windows.Win32.AI.MachineLearning.DirectML
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Device from Windows.Win32.AI.MachineLearning.DirectML
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Device from Windows.Win32.AI.MachineLearning.DirectML
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.AI.MachineLearning.WinML
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Device from Windows.Win32.AI.MachineLearning.WinML
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Device from Windows.Win32.AI.MachineLearning.WinML
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::D3D12_RESOURCE_STATES from Windows.Win32.Graphics.Direct3D11on12
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::D3D12_RESOURCE_STATES from Windows.Win32.Graphics.Direct3D11on12
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::D3D12_RESOURCE_STATES from Windows.Win32.Graphics.Direct3D11on12
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::D3D12_RESOURCE_STATES from Windows.Win32.Graphics.Direct3D11on12
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12CommandQueue from Windows.Win32.Graphics.Direct3D11on12
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Fence from Windows.Win32.Graphics.Direct3D11on12
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12CommandQueue from Windows.Win32.Graphics.Direct3D11on12
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Fence from Windows.Win32.Graphics.Direct3D11on12
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12CommandQueue from Windows.Win32.Graphics.Direct3D9on12
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Fence from Windows.Win32.Graphics.Direct3D9on12
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12CommandQueue from Windows.Win32.Graphics.Direct3D9on12
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Fence from Windows.Win32.Graphics.Direct3D9on12
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Pageable from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Pageable from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Pageable from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12CommandList from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12CommandAllocator from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::D3D12_RESOURCE_BARRIER from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::D3D12_DISCARD_REGION from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12QueryHeap from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::D3D12_QUERY_TYPE from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12QueryHeap from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::D3D12_QUERY_TYPE from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12QueryHeap from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::D3D12_QUERY_TYPE from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::D3D12_PREDICATION_OP from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::D3D12_WRITEBUFFERIMMEDIATE_PARAMETER from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::D3D12_WRITEBUFFERIMMEDIATE_MODE from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12CommandAllocator from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::D3D12_RESOURCE_BARRIER from Windows.Win32.Media.MediaFoundation
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.Media.MediaFoundation
+collision: constant Windows.Win32.NetworkManagement.NetManagement::AE_SRVSTATUS renamed to AE_SRVSTATUS_CONST
+collision: constant Windows.Win32.NetworkManagement.NetManagement::AE_SESSLOGON renamed to AE_SESSLOGON_CONST
+collision: constant Windows.Win32.NetworkManagement.NetManagement::AE_SESSLOGOFF renamed to AE_SESSLOGOFF_CONST
+collision: constant Windows.Win32.NetworkManagement.NetManagement::AE_SESSPWERR renamed to AE_SESSPWERR_CONST
+collision: constant Windows.Win32.NetworkManagement.NetManagement::AE_CONNSTART renamed to AE_CONNSTART_CONST
+collision: constant Windows.Win32.NetworkManagement.NetManagement::AE_CONNSTOP renamed to AE_CONNSTOP_CONST
+collision: constant Windows.Win32.NetworkManagement.NetManagement::AE_CONNREJ renamed to AE_CONNREJ_CONST
+collision: constant Windows.Win32.NetworkManagement.NetManagement::AE_RESACCESS renamed to AE_RESACCESS_CONST
+collision: constant Windows.Win32.NetworkManagement.NetManagement::AE_RESACCESSREJ renamed to AE_RESACCESSREJ_CONST
+collision: constant Windows.Win32.NetworkManagement.NetManagement::AE_CLOSEFILE renamed to AE_CLOSEFILE_CONST
+collision: constant Windows.Win32.NetworkManagement.NetManagement::AE_SERVICESTAT renamed to AE_SERVICESTAT_CONST
+collision: constant Windows.Win32.NetworkManagement.NetManagement::AE_ACLMOD renamed to AE_ACLMOD_CONST
+collision: constant Windows.Win32.NetworkManagement.NetManagement::AE_UASMOD renamed to AE_UASMOD_CONST
+collision: constant Windows.Win32.NetworkManagement.NetManagement::AE_NETLOGON renamed to AE_NETLOGON_CONST
+collision: constant Windows.Win32.NetworkManagement.NetManagement::AE_NETLOGOFF renamed to AE_NETLOGOFF_CONST
+collision: constant Windows.Win32.NetworkManagement.NetManagement::AE_LOCKOUT renamed to AE_LOCKOUT_CONST
+collision: constant Windows.Win32.Networking.HttpServer::HTTP_VERSION renamed to HTTP_VERSION_CONST
+error: reference to non-emitted namespace Windows.System::DispatcherQueueController from Windows.Win32.System.WinRT
+error: reference to non-emitted namespace Windows.UI.Composition::ICompositionSurface from Windows.Win32.System.WinRT.Composition
+error: reference to non-emitted namespace Windows.UI.Composition::ICompositionSurface from Windows.Win32.System.WinRT.Composition
+error: reference to non-emitted namespace Windows.UI.Composition::CompositionGraphicsDevice from Windows.Win32.System.WinRT.Composition
+error: reference to non-emitted namespace Windows.UI.Composition::ICompositionSurface from Windows.Win32.System.WinRT.Composition
+error: reference to non-emitted namespace Windows.UI.Composition::ICompositionSurface from Windows.Win32.System.WinRT.Composition
+error: reference to non-emitted namespace Windows.UI.Composition::CompositionGraphicsDevice from Windows.Win32.System.WinRT.Composition
+error: reference to non-emitted namespace Windows.UI.Composition::CompositionTexture from Windows.Win32.System.WinRT.Composition
+error: reference to non-emitted namespace Windows.UI.Composition::CompositionTexture from Windows.Win32.System.WinRT.Composition
+error: reference to non-emitted namespace Windows.UI.Composition::CompositionCapabilities from Windows.Win32.System.WinRT.Composition
+error: reference to non-emitted namespace Windows.UI.Composition::CompositionCapabilities from Windows.Win32.System.WinRT.Composition
+error: reference to non-emitted namespace Windows.UI.Composition.Desktop::DesktopWindowTarget from Windows.Win32.System.WinRT.Composition
+error: reference to non-emitted namespace Windows.UI.Composition.Desktop::DesktopWindowTarget from Windows.Win32.System.WinRT.Composition
+error: reference to non-emitted namespace Windows.Foundation::IPropertyValue from Windows.Win32.System.WinRT.Graphics.Direct2D
+error: reference to non-emitted namespace Windows.Graphics.Effects::IGraphicsEffectSource from Windows.Win32.System.WinRT.Graphics.Direct2D
+error: reference to non-emitted namespace Windows.Foundation::IPropertyValue from Windows.Win32.System.WinRT.Graphics.Direct2D
+error: reference to non-emitted namespace Windows.Graphics.Effects::IGraphicsEffectSource from Windows.Win32.System.WinRT.Graphics.Direct2D
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Device from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::D3D12_RESOURCE_DESC from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Device from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::D3D12_RESOURCE_DESC from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12ProtectedResourceSession from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12CommandQueue from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12CommandQueue from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Device from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::D3D12_RESOURCE_DESC from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Device from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::D3D12_RESOURCE_DESC from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12ProtectedResourceSession from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12CommandQueue from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12CommandQueue from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Fence from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Fence from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Fence from Windows.Win32.System.WinRT.Holographic
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.System.WinRT.ML
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.System.WinRT.ML
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.System.WinRT.ML
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12Resource from Windows.Win32.System.WinRT.ML
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12CommandQueue from Windows.Win32.System.WinRT.ML
+error: reference to non-emitted namespace Windows.Win32.Graphics.Direct3D12::ID3D12CommandQueue from Windows.Win32.System.WinRT.ML
+error: reference to non-emitted namespace Windows.Foundation.Collections::IPropertySet from Windows.Win32.System.WinRT.Metadata
+error: reference to non-emitted namespace Windows.Storage.Streams::IPropertySetSerializer from Windows.Win32.System.WinRT.Metadata
+warning: skipped constant TVI_ROOT: HTREEITEM
+warning: skipped constant TVI_FIRST: HTREEITEM
+warning: skipped constant TVI_LAST: HTREEITEM
+warning: skipped constant TVI_SORT: HTREEITEM
